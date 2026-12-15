@@ -1,0 +1,7 @@
+let student = {
+    name:"rasmitha",
+    greet:function() {
+        console.log("hello");
+    }
+}
+student.greet();
