@@ -1,0 +1,8 @@
+let student= {
+    name:"rasmitha",
+    age:20,
+    college:"scient institute",
+    course:"csm",
+}
+console.log("name" in student);
+console.log("skills" in student);
